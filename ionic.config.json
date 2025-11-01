@@ -1,5 +1,8 @@
 {
   "name": "photo-gallery",
-  "integrations": {},
-  "type": "vue-vite"
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite",
+  "npmClient": "pnpm"
 }
