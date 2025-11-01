@@ -47,6 +47,9 @@ importers:
       '@ionic/vue-router':
         specifier: ^8.0.0
         version: 8.7.8(@stencil/core@4.38.2)(vue-router@4.6.3(vue@3.5.22(typescript@5.6.3)))(vue@3.5.22(typescript@5.6.3))
+      capacitor-plugin-safe-area:
+        specifier: ^4.0.2
+        version: 4.0.2(@capacitor/core@7.4.4)
       ionicons:
         specifier: ^7.0.0
         version: 7.4.0
@@ -1522,6 +1525,11 @@ packages:
 
   caniuse-lite@1.0.30001752:
     resolution: {integrity: sha512-vKUk7beoukxE47P5gcVNKkDRzXdVofotshHwfR9vmpeFKxmI5PBpgOMC18LUJUA/DvJ70Y7RveasIBraqsyO/g==}
+
+  capacitor-plugin-safe-area@4.0.2:
+    resolution: {integrity: sha512-PVwbxkhzfodNud6oRR/kHI0t56EU7DVXuziMJxAPN8jMKy5AXc1KJ1NwR5dKOSQHd107yiJygdblSjf4iMw0eg==}
+    peerDependencies:
+      '@capacitor/core': '>=7.0.0'
 
   caseless@0.12.0:
     resolution: {integrity: sha512-4tYFyifaFfGacoiObjJegolkwSU4xQNGbVgUiNYVUxbQ2x2lUsFvY4hVgVzGiIe6WLOPqycWXA40l+PWsxthUw==}
@@ -4716,6 +4724,10 @@ snapshots:
   callsites@3.1.0: {}
 
   caniuse-lite@1.0.30001752: {}
+
+  capacitor-plugin-safe-area@4.0.2(@capacitor/core@7.4.4):
+    dependencies:
+      '@capacitor/core': 7.4.4
 
   caseless@0.12.0: {}
 
